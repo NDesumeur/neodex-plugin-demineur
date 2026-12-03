@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.demineur",
   "repo": "NDesumeur/neodex-plugin-demineur",
-  "version": "1.3.0",
-  "sha256": "fbddc97a247b8eb71cbbcece5de59a4b4495f2c64ef626a51d9371ab78e90704",
-  "approvedAt": "2026-11-25T17:16:41.492Z",
+  "version": "1.3.1",
+  "sha256": "e268d8d3ec89c071da9aba5d44fc76f1adb6592492b4ac59b66493591ffbc44b",
+  "approvedAt": "2026-12-03T13:21:54.206Z",
   "neobase": ">=4.0.0",
-  "signature": "p913jWHMbq+Ohb25XXoie0zpLTcuOYxDMWj2vtyx+xrOM/JQbde5EU2gzuW8wsSRi7rHa/f51W88ZfCIn2kPCg=="
+  "signature": "5edlIEI782CPGYxDk6NaIKPJvk4ngBHxaI/F4UzMIu07p1G2rtDnqEPGiFWs1fT6kcstWHeRj+KLnIASpecrDg=="
 }
